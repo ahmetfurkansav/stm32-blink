@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "STM32 Debug",
+            "cwd": "${workspaceFolder}",
+            "executable": "./build/Debug/Blinkk.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "stlink",
+            "device": "STM32F103C8"
+        }
+    ],
+    "stm32.selectedChip": "STM32F103C8TX",
+    "stm32-for-vscode.openOCDPath": false,
+    "stm32-for-vscode.makePath": false
+}
